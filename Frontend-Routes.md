@@ -58,11 +58,12 @@ The game details page provides in-depth information including title, developer, 
 * `PUT /games/:id/reviews/:id`
 * `DELETE /reviews/:id`
 
-### Library
+### Search bar
 
-## `/users/:id/library`
+## 
 
-## Only session users will have access to this feature. This page allows any purchased games to be stored here for browsing and for future downloading / play
+## Allow any user to type in the game title to search for. upon 'enter' , the user will be redirected to the game's detail page
 
-* `GET /users/:id/library`
+* `GET /games/:id`
+
 
