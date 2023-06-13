@@ -18,7 +18,7 @@ Vapor is a `Steam` clone, a platform where users can browse, purchase, and revie
  * Only session users have access to this feature.
  * From here they can freely browse / add / edit / remove games to / from their cart
 
-## 4. Library
- * Only session users have access to this feature.
- * session users can freely browse their purchased games
+## 4. Search bar
+ * Allow any user to search for available games.
+ * This will bring them directly into the game's detail page.
 
